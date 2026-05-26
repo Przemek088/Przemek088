@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hello there 👋 I'm Przemek
 
-<!--
-**Przemek088/Przemek088** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- Network Engineer focused on networking, troubleshooting and infrastructure
+- ICT graduate interested in computer networks, cloud computing and DevOps
+- Interested in automation, monitoring systems and modern network architectures
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧰 Languages and Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,bash,python,cpp,git,github,docker,kubernetes,ansible,aws,gcp,vscode" />
+</p>
